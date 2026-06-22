@@ -1,0 +1,8 @@
+{
+  "cocosExe": "C:\\ProgramData\\cocos\\editors\\Creator\\3.8.7\\CocosCreator.exe",
+  "cocosVersion": "3.8.7",
+  "superHtmlBuild": "extensions/super-html/dist/core/build.js",
+  "namingPattern": "{prefix}_{board}_{id}_emb_na_noseason_en_{token}_{theme}",
+  "namingPrefix": "hxs_mip_mindstorm",
+  "startingBuildId": 42162
+}

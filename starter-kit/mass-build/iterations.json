@@ -1,0 +1,53 @@
+{
+  "iterations": [
+    {
+      "token": "12clks",
+      "config": {
+        "enableGameEndClickCount": true,
+        "gameEndClickCount": 12,
+        "enableGameEndTimer": false,
+        "enableStoreClickCount": false,
+        "enableStoreTimer": false
+      }
+    },
+    {
+      "token": "30s",
+      "config": {
+        "enableGameEndTimer": true,
+        "gameEndTimerSeconds": 30,
+        "enableGameEndClickCount": false,
+        "enableStoreClickCount": false,
+        "enableStoreTimer": false
+      }
+    },
+    {
+      "token": "60s",
+      "config": {
+        "enableGameEndTimer": true,
+        "gameEndTimerSeconds": 60,
+        "enableGameEndClickCount": false,
+        "enableStoreClickCount": false,
+        "enableStoreTimer": false
+      }
+    },
+    {
+      "token": "120s",
+      "config": {
+        "enableGameEndTimer": true,
+        "gameEndTimerSeconds": 120,
+        "enableGameEndClickCount": false,
+        "enableStoreClickCount": false,
+        "enableStoreTimer": false
+      }
+    },
+    {
+      "token": "{target}score",
+      "config": {
+        "enableGameEndClickCount": false,
+        "enableGameEndTimer": false,
+        "enableStoreClickCount": false,
+        "enableStoreTimer": false
+      }
+    }
+  ]
+}

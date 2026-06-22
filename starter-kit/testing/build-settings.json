@@ -1,0 +1,9 @@
+{
+  "platform": "web-mobile",
+  "buildPath": "project://build/web-test",
+  "outputName": "web-mobile",
+  "debug": false,
+  "md5Cache": false,
+  "skipCompressTexture": false,
+  "nativeCodeBundleMode": "asmjs"
+}

@@ -1,0 +1,8 @@
+{
+  "name": "playable-ad-factory",
+  "version": "1.0.0",
+  "scripts": {
+    "setup": "node setup.js",
+    "dashboard": "node dashboard/server.js"
+  }
+}
